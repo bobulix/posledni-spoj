@@ -1,0 +1,104 @@
+den 20261208
+
+=== priorita 2: kandidátů 133, zahozeno 0, částečná shoda (ponecháno) 37
+zahozeno kvůli zdroji: 
+  ČÁST  4/20  IDZK:981 Vyškov, aut.nádr. 07:55 → Kroměříž, aut.nádr.  ≈  JMK:754 Vyškov, Autobusové nádraží 07:52 → Ivanovice na Hané, aut. st.
+  ČÁST  2/14  IDZK:900 Kyjov, aut.st. 09:10 → Koryčany, nám.  ≈  JMK:642 Kyjov, aut. st. 09:11 → Bučovice, aut. st.
+  ČÁST  4/12  IDZK:983 Morkovice-Slížany, Morkovice, nám. 06:07 → Vyškov, aut.nádr.  ≈  JMK:753 Pačlavice 06:09 → Vyškov, Autobusové nádraží
+  ČÁST  2/26  IDZK:990 Valašské Klobouky, aut.st. 05:08 → Brno, ÚAN Zvonařka  ≈  JMK:84 Brno, Stará osada 07:49 → Brno, Stará osada
+  ČÁST  2/18  IDZK:990 Uherský Brod, dopravní terminál 05:30 → Brno, ÚAN Zvonařka  ≈  JMK:84 Brno, Stará osada 07:09 → Brno, Stará osada
+  ČÁST  2/22  IDZK:981 Kroměříž, aut.nádr. 20:45 → Vyškov, aut.nádr.  ≈  JMK:750 Studnice 21:07 → Vyškov, Autobusové nádraží
+  ČÁST  2/23  IDZK:900 Staré Hutě, Obecní úřad 04:55 → Kyjov, aut.st.  ≈  JMK:663 Kyjov, železniční stanice 05:33 → Hodonín, autobusové nádraží
+  ČÁST  2/14  IDZK:900 Kyjov, aut.st. 14:45 → Koryčany, nám.  ≈  JMK:660 Kyjov, aut. st. 14:46 → Dambořice
+  ČÁST  2/14  IDZK:900 Kyjov, aut.st. 05:15 → Koryčany, nám.  ≈  JMK:671 Kyjov, Bohuslavice, železniční stanice 04:53 → Kyjov, nemocnice
+  ČÁST  2/6  IDZK:955 Zlín, aut.nádr. 16:05 → Brno, ÚAN Zvonařka  ≈  JMK:77 Brno, Letiště Tuřany - terminál 17:12 → Brno, Úzká
+  ČÁST  2/22  IDZK:981 Kroměříž, aut.nádr. 05:05 → Vyškov, aut.nádr.  ≈  JMK:742 Vyškov, Fritzmeier 05:50 → Vyškov, Poliklinika
+  ČÁST  2/20  IDZK:981 Kroměříž, aut.nádr. 10:35 → Vyškov, aut.nádr.  ≈  JMK:743 Vyškov, Autobusové nádraží 11:24 → Vyškov, Poliklinika
+
+=== priorita 4: kandidátů 201, zahozeno 0, částečná shoda (ponecháno) 36
+zahozeno kvůli zdroji: 
+  ČÁST  2/22  PMDP:11 Plzeň, Křimice 11:03 → Plzeň, Ústřední hřbitov  ≈  PID:523 Plzeň, Terminál Hlavní nádraží 11:27 → Rožmitál p.Tř., aut.st.
+  ČÁST  2/27  PMDP:13 Plzeň, NC Černice 08:01 → Plzeň, Na Dlouhých  ≈  PID:523 Rožmitál p.Tř., aut.st. 06:55 → Plzeň, Terminál Hlavní nádraží
+  ČÁST  2/22  PMDP:11 Plzeň, Křimice 07:03 → Plzeň, Ústřední hřbitov  ≈  PID:523 Rožmitál p.Tř., aut.st. 06:00 → Plzeň, Terminál Hlavní nádraží
+  ČÁST  2/16  PMDP:33 Plzeň, Hlavní nádraží 14:26 → Plzeň, Sídliště Košutka  ≈  PID:523 Rožmitál p.Tř., aut.st. 13:04 → Plzeň, Terminál Hlavní nádraží
+  ČÁST  2/22  PMDP:17 Plzeň, Doubravka 05:15 → Plzeň, Nová Hospoda  ≈  PID:523 Rožmitál p.Tř., aut.st. 04:10 → Plzeň, Terminál Hlavní nádraží
+  ČÁST  2/21  PMDP:16 Plzeň, Sídliště Bory 16:13 → Plzeň, Doubravka  ≈  PID:523 Rožmitál p.Tř., aut.st. 15:10 → Plzeň, Terminál Hlavní nádraží
+  ČÁST  2/21  PMDP:16 Plzeň, Sídliště Bory 07:26 → Plzeň, Doubravka  ≈  PID:523 Plzeň, Terminál Hlavní nádraží 07:45 → Rožmitál p.Tř., aut.st.
+  ČÁST  2/19  PMDP:16 Plzeň, Doubravka 14:15 → Plzeň, Sídliště Bory  ≈  PID:523 Rožmitál p.Tř., aut.st. 13:04 → Plzeň, Terminál Hlavní nádraží
+  ČÁST  2/22  PMDP:11 Plzeň, Křimice 13:03 → Plzeň, Ústřední hřbitov  ≈  PID:523 Plzeň, Terminál Hlavní nádraží 13:27 → Rožmitál p.Tř., aut.st.
+  ČÁST  2/15  PMDP:10 Plzeň, Tylova 13:23 → Plzeň, Čechurov  ≈  PID:523 Plzeň, Terminál Hlavní nádraží 13:27 → Rožmitál p.Tř., aut.st.
+  ČÁST  2/22  PMDP:11 Plzeň, Křimice 05:03 → Plzeň, Ústřední hřbitov  ≈  PID:523 Rožmitál p.Tř., aut.st. 04:10 → Plzeň, Terminál Hlavní nádraží
+  ČÁST  2/29  PMDP:13 Plzeň, Na Dlouhých 17:05 → Plzeň, NC Černice  ≈  PID:523 Plzeň, Terminál Hlavní nádraží 17:27 → Rožmitál p.Tř., aut.st.
+
+=== priorita 100: kandidátů 2879, zahozeno 2869, částečná shoda (ponecháno) 0
+zahozeno kvůli zdroji: CZPTT 2869
+  ZAHOZ 6/6  PID:S34 Praha Masarykovo nádr. 09:11 → Praha-Čakovice  ≈  CZPTT:Os 7766 Praha Masaryk. n. 09:11 → Praha-Čakovice
+  ZAHOZ 3/3  PID:S45 Kladno 21:45 → Kladno-Ostrovec  ≈  CZPTT:Os 17176 Kladno 21:45 → Kladno-Ostrovec
+  ZAHOZ 8/8  PID:S61 Praha hlavní nádraží 05:49 → Úvaly  ≈  CZPTT:Os 28203 Praha hl. n. 05:49 → Úvaly
+  ZAHOZ 13/13  PID:S65 Rudná u Prahy 07:10 → Praha-Smíchov  ≈  CZPTT:Os 25905 Rudná u Prahy 07:10 → Praha-Smíchov
+  ZAHOZ 6/6  PID:S23 Čelákovice 20:36 → Brandýs nad Labem  ≈  CZPTT:Os 19432 Čelákovice 20:36 → Brandýs nad Labem
+  ZAHOZ 12/12  PID:S76 Lochovice 20:05 → Zadní Třebaň  ≈  CZPTT:Os 27731 Lochovice 20:05 → Zadní Třebaň
+  ZAHOZ 19/19  PID:S9 Praha hlavní nádraží 07:51 → Benešov u Prahy  ≈  CZPTT:Os 2519 Praha hl. n. 07:51 → Benešov u Prahy
+  ZAHOZ 14/14  PID:S6 Beroun 09:22 → Praha-Smíchov  ≈  CZPTT:Os 19913 Beroun 09:22 → Praha-Smíchov
+  ZAHOZ 10/10  PID:S99 Vlašim 20:26 → Benešov u Prahy  ≈  CZPTT:Os 19156 Vlašim 20:26 → Benešov u Prahy
+  ZAHOZ 10/10  PID:S27 Třemošnice 18:11 → Čáslav  ≈  CZPTT:Os 15928 Třemošnice 18:11 → Čáslav
+  ZAHOZ 11/11  PID:S11 Pečky 09:12 → Kouřim  ≈  CZPTT:Os 19312 Pečky 09:12 → Kouřim
+  ZAHOZ 18/18  PID:S18 Ledečko 18:04 → Kolín  ≈  CZPTT:Os 22215 Ledečko 18:04 → Kolín
+
+=== priorita 101: kandidátů 1123, zahozeno 1061, částečná shoda (ponecháno) 0
+zahozeno kvůli zdroji: CZPTT 1061
+  ZAHOZ 14/14  JMK:S91 Hodonín, autobusové nádraží 19:22 → Velká nad Veličkou, železniční stanice  ≈  CZPTT:Os 2725 Hodonín 19:22 → Velká nad Veličkou
+  ZAHOZ 5/6  JMK:S51 Šakvice, železniční stanice 13:03 → Břeclav, autobusové nádraží  ≈  CZPTT:Os 14613 Šakvice 13:03 → Břeclav
+  ZAHOZ 4/4  JMK:S22 Březová nad Svitavou, železniční stanice 22:47 → Letovice, železniční stanice  ≈  CZPTT:Os 4779 Česká Třebová 22:17 → Letovice
+  ZAHOZ 4/5  JMK:S82 Retz 20:17 → Znojmo, autobusové nádraží  ≈  CZPTT:Os 2254 Retz 20:17 → Znojmo
+  ZAHOZ 5/6  JMK:S4 Zastávka, železniční stanice 15:13 → Brno, Hlavní nádraží  ≈  CZPTT:Os 4821 Zastávka u Brna 15:13 → Brno hl. n.
+  ZAHOZ 9/9  JMK:S81 Moravské Budějovice 13:38 → Znojmo, autobusové nádraží  ≈  CZPTT:Os 24815 Okříšky 13:02 → Znojmo
+  ZAHOZ 6/8  JMK:S2 Rájec-Jestřebí, železniční stanice 18:08 → Brno, Hlavní nádraží  ≈  CZPTT:Os 4035 Rájec-Jestřebí 18:08 → Brno hl. n.
+  ZAHOZ 4/5  JMK:S9 Břeclav, autobusové nádraží 17:35 → Hodonín, autobusové nádraží  ≈  CZPTT:Os 4263 Břeclav 17:35 → Hodonín
+  ZAHOZ 6/7  JMK:S6 Veselí nad Moravou, železniční stanice 13:34 → Uherské Hradiště  ≈  CZPTT:Os 12207 Veselí nad Moravou 13:34 → Uherské Hradiště
+  ZAHOZ 17/19  JMK:S3 Hustopeče, autobusové nádraží 18:04 → Tišnov, železniční stanice  ≈  CZPTT:Os 4656 Hustopeče u Brna 18:04 → Tišnov
+  ZAHOZ 14/16  JMK:S3 Tišnov, železniční stanice 15:44 → Židlochovice, železniční stanice  ≈  CZPTT:Os 4941 Tišnov 15:44 → Židlochovice
+  ZAHOZ 5/6  JMK:S51 Břeclav, autobusové nádraží 08:33 → Šakvice, železniční stanice  ≈  CZPTT:Os 14608 Břeclav 08:33 → Šakvice
+
+=== priorita 102: kandidátů 519, zahozeno 519, částečná shoda (ponecháno) 0
+zahozeno kvůli zdroji: CZPTT 519
+  ZAHOZ 12/13  IDZK:Os 93214 Vsetín 13:00 → Hranice na Moravě  ≈  CZPTT:Os 93214 Vsetín 13:00 → Hranice na Moravě
+  ZAHOZ 12/13  IDZK:Os 93208 Vsetín 10:08 → Hranice na Moravě  ≈  CZPTT:Os 93208 Vsetín 10:08 → Hranice na Moravě
+  ZAHOZ 9/9  IDZK:R18 Luhačovice 18:03 → Olomouc hlavní nádraží  ≈  CZPTT:R 880 Luhačovice 18:03 → Olomouc hl. n.
+  ZAHOZ 5/5  IDZK:S9 Otrokovice 11:15 → Staré Město u Uherského Hradiště  ≈  CZPTT:Os 4232 Otrokovice 11:15 → St. Město u U.H.
+  ZAHOZ 15/15  IDZK:S11 Vizovice 10:52 → Otrokovice  ≈  CZPTT:Os 14222 Vizovice 10:52 → Otrokovice
+  ZAHOZ 23/23  IDZK:S4 Rožnov pod Radhoštěm 10:59 → Kojetín  ≈  CZPTT:Os 3918 Rožnov p.R. 10:59 → Kojetín
+  ZAHOZ 14/14  IDZK:S23 Velké Karlovice 13:05 → Vsetín  ≈  CZPTT:Os 13268 Velké Karlovice 13:05 → Vsetín
+  ZAHOZ 15/15  IDZK:R56 Staré Město u Uherského Hradiště 08:27 → Brno hlavní nádraží  ≈  CZPTT:Sp 1764 St. Město u U.H. 08:27 → Brno hl. n.
+  ZAHOZ 8/8  IDZK:S2 Bylnice 18:01 → Horní Lideč  ≈  CZPTT:Os 23240 Bylnice 18:01 → Horní Lideč
+  ZAHOZ 13/13  IDZK:S5 Staré Město u Uherského Hradiště 13:38 → Bojkovice  ≈  CZPTT:Os 4341 St. Město u U.H. 13:38 → Bojkovice
+  ZAHOZ 12/12  IDZK:R13 Olomouc hlavní nádraží 13:05 → Brno hlavní nádraží  ≈  CZPTT:R 808 Olomouc hl. n. 13:05 → Brno hl. n.
+  ZAHOZ 8/8  IDZK:S11 Vizovice 21:32 → Zlín střed  ≈  CZPTT:Os 14274 Vizovice 21:32 → Zlín střed
+
+=== priorita 200: kandidátů 42606, zahozeno 31663, částečná shoda (ponecháno) 4337
+zahozeno kvůli zdroji: PID 18233, JMK 8416, IDZK 4953, PMDP 36, DPMO 25
+  ZAHOZ 21/21  JDF:210638 Beroun, autobusové nádraží 17:30 → Broumy, radnice  ≈  PID:638 Beroun, autobusové nádraží 17:30 → Broumy, radnice
+  ZAHOZ 6/7  JDF:728505 Rajhrad, žel.st. 10:29 → Židlochovice, žel.st.  ≈  JMK:505 Rajhrad, železniční stanice 10:29 → Židlochovice, železniční stanice
+  ZAHOZ 20/20  JDF:199993 Praha, Letňany 15:59 → Praha, Háje  ≈  PID:C Praha, Letňany 15:59 → Praha, Háje
+  ZAHOZ 19/19  JDF:210545 Hořovice, nám.B.Němcové 14:35 → Strašice, ObÚ  ≈  PID:545 Hořovice, nám.B.Němcové 14:35 → Strašice, ObÚ
+  ZAHOZ 15/15  JDF:199991 Praha, Nemocnice Motol 16:32 → Praha, Skalka  ≈  PID:A Praha, Nemocnice Motol 16:32 → Praha, Skalka
+  ZAHOZ 21/21  JDF:100348 Neratovice, U Vojtěcha 05:18 → Praha, Ládví  ≈  PID:348 Neratovice, U Vojtěcha 05:18 → Ládví
+  ZAHOZ 11/11  JDF:728555 Podivín, žel.st. 08:18 → Valtice, aut.st.  ≈  JMK:555 Podivín, železniční stanice 08:18 → Valtice, aut. st.
+  ZAHOZ 33/33  JDF:772165 Kroměříž, aut.nádr. 13:35 → Uherské Hradiště, aut.nádr.  ≈  IDZK:165 Kroměříž, aut.nádr. 13:35 → Uherské Hradiště, aut.nádr.
+  ZAHOZ 10/11  JDF:728512 Dolní Kounice, Masarykovo nám. 05:31 → Modřice, žel.st.  ≈  JMK:512 Dolní Kounice, Masarykovo nám. 05:31 → Modřice, železniční stanice
+  ZAHOZ 16/16  JDF:199991 Praha, Nemocnice Motol 20:58 → Praha, Depo Hostivař  ≈  PID:A Praha, Nemocnice Motol 20:58 → Praha, Depo Hostivař
+  ZAHOZ 7/8  JDF:727154 Židlochovice, žel.st. 09:22 → Medlov  ≈  JMK:154 Židlochovice, železniční stanice 09:22 → Medlov
+  ZAHOZ 10/10  JDF:728432 Ivančice, nám. 08:18 → Moravský Krumlov, aut.nádr.  ≈  JMK:432 Ivančice, náměstí 08:18 → Moravský Krumlov, autobusové nádraží
+  ČÁST  2/13  JDF:891370 Olomouc, aut.nádr. 17:03 → Slatinice, lázně  ≈  DPMO:19 Olomouc, Holice 16:57 → Olomouc, Tabulový vrch
+  ČÁST  5/23  JDF:13 Planá n.Luž., Strkov 09:37 → Tábor, Klokoty, točna  ≈  PID:408 Tábor, aut.nádr. 10:05 → Roztyly
+  ČÁST  3/18  JDF:13 Ostrava, Zábřeh 07:46 → Ostrava, Hranečník  ≈  IDZK:980 Rožnov p.Radh., aut.st. 06:30 → Ostrava, Mor.Ostrava, náměstí Republiky
+  ČÁST  4/12  JDF:440055 Tlučná, konečná 20:07 → Plzeň, CAN  ≈  PMDP:2 Plzeň, Skvrňany 20:18 → Plzeň, Světovar
+  ČÁST  3/40  JDF:562732 Žatec, aut.nádr. 15:33 → Litvínov, nám.Míru  ≈  PID:389 Louny, aut.nádr. 15:34 → Chomutov, žel.st.
+  ČÁST  2/22  JDF:316 Frýdek-Místek, Místek, u Václavíků 05:54 → Frýdek-Místek, Místek, poliklinika  ≈  IDZK:980 Ostrava, Mor.Ostrava, náměstí Republiky 05:40 → Rožnov p.Radh., aut.st.
+  ČÁST  2/11  JDF:500451 Nový Bor, aut.nádr. 15:05 → Česká Lípa, aut.nádr.  ≈  PID:400 Nový Bor, aut.nádr. 15:05 → Varnsdorf, aut.nádr.
+  ČÁST  2/10  JDF:103912 Praha, Na příkopě 10:40 → Praha, Na příkopě  ≈  PID:12 Praha, Lehovec 10:23 → Praha, Sídliště Barrandov
+  ČÁST  4/46  JDF:90 Brno, Ořešín 04:29 → Brno, Kohoutovice, hájenka  ≈  JMK:2 Brno, Vozovna Medlánky 04:38 → Brno, Stará osada
+  ČÁST  6/20  JDF:390216 Tábor, aut.nádr. 17:10 → Borotín  ≈  PID:459 Tábor, aut.nádr. 17:10 → Olbramovice, žel.st.
+  ČÁST  3/11  JDF:891378 Drahanovice, Ludéřov, rest. 05:21 → Olomouc, aut.nádr.  ≈  DPMO:7 Olomouc, Neředín, kremat. 05:44 → Olomouc, Fibichova
+  ČÁST  2/18  JDF:606 Kladno, Energie 12:44 → Kladno, Okrsek 4  ≈  PID:600 Kladno, autobusové nádraží 12:55 → Louny, aut.nádr.
+linky s částečnou shodou: 606×141, 602×130, 603×118, 605×114, 601×84, 614×79, 604×75, 100332×73, 890302×66, 104×63, 101×52, 609×50, 2×47, 1×45, 105×41, 891364×40, 10×40, 450421×40, 440055×39, 13×39, 610×35, 891340×34, 11×32, 440321×32, 100394×31, 100384×30, 440066×29, 30×29, 100303×28, 100328×28, 53×28, 891370×28, 891392×27, 460521×25, 100339×24, 100343×24, 440332×23, 171×23, 100363×23, 100380×23
