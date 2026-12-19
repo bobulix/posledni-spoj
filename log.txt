@@ -1,0 +1,13 @@
+[     0s] dny 20261219 … 20270101
+[     9s] PID zastávek 18413 jízd 99481 zastavení 2165747
+Traceback (most recent call last):
+  File "/home/runner/work/posledni-spoj/posledni-spoj/pipeline/national.py", line 141, in <module>
+    srcs = [x for x in (load_source(k, d, kd, dates) for k, d, kd in SOURCES) if x is not None]
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/posledni-spoj/posledni-spoj/pipeline/national.py", line 141, in <genexpr>
+    srcs = [x for x in (load_source(k, d, kd, dates) for k, d, kd in SOURCES) if x is not None]
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/posledni-spoj/posledni-spoj/pipeline/national.py", line 84, in load_source
+    df.columns = [c.strip() for c in df.columns]
+                                     ^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'columns'
