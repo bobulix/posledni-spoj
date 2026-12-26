@@ -1,0 +1,592 @@
+CZPTT	Szkl. Poręba Górna
+CZPTT	Szkl. Poręba Huta
+CZPTT	Cranzahl
+CZPTT	Bärenstein
+CZPTT	Vrbovce zastávka z
+CZPTT	Brestovec z
+CZPTT	Bad Schandau
+CZPTT	Bad Schandau
+CZPTT	Krippen Hp
+CZPTT	Schmilka-Hirschmühle
+CZPTT	Schöna
+CZPTT	Rathmannsdorf(Pirna)
+CZPTT	Porschdorf(Pirna)
+CZPTT	Goßdorf-Kohlmühle
+CZPTT	Ulbersdorf
+CZPTT	Amtshainersdorf
+CZPTT	Sebnitz(Sachs)
+CZPTT	Sebnitz(Sachs)
+CZPTT	Bad Schandau
+CZPTT	Čadca
+CZPTT	Svrčinovec zast. z
+CZPTT	Bad Brambach
+CZPTT	Klingenthal
+CZPTT	Zwota
+CZPTT	Zwota-Zechenbach
+CZPTT	Zwotental
+CZPTT	Johanngeorgenstadt
+CZPTT	Gmünd NÖ
+CZPTT	Hohenau
+CZPTT	Hohenau
+CZPTT	Seifhennersdorf
+JDF	Černovcy,AS
+JDF	K.-Podilskyy,AS
+JDF	Chmeľnickij,AS
+JDF	Vinnica,AS Zachidnij
+JDF	Vinnica,AS
+JDF	Kiev,AS
+JDF	Boryspil,AS
+JDF	Jahotyn,AS
+JDF	Pyryatyn,AS
+JDF	Lubny,AS
+JDF	Hlyboka Dolyna,AS
+JDF	Poltawa,AS
+JDF	Valky,AS
+JDF	Charkov,AS Haharina
+JDF	Orhei,aut.nádr.
+JDF	Chisinau,aut.nádr.
+JDF	Leušeny,ZOLL
+JDF	Albita,ZOLL
+JDF	Nadlac,ZOLL
+JDF	Nagylak,ZOLL
+JDF	Ružomberok,AS
+JDF	Lipt.Mikuláš,AS
+JDF	Rajka,oh.ZOLL
+JDF	Budapest,Kelenföld aut.áll.
+JDF	Budapest,Népliget aut.áll.
+JDF	Budapest,Liszt Ferenc T2
+JDF	Budapest,Liszt Ferenc T2
+JDF	Nickelsdorf,ZOLL
+JDF	Wien,Flughafen Wien
+JDF	Wien,Südtirolerplatz
+JDF	Ártánd,oh.ZOLL
+JDF	Bors,ZOLL
+JDF	Stanca,ZOLL
+JDF	Costesti,ZOLL
+JDF	Balti,aut.nádr.
+JDF	Chisinau,aut.nádr.NORD
+JDF	Albita,ZOLL
+JDF	Nagylak,ZOLL
+JDF	Csanádpalota,ZOLL
+JDF	Bremen,Fernbusterminal
+JDF	Hannover,ZOB
+JDF	Berlin,ZOB am Funkturm
+JDF	Berlin,Bahnhof Südkreuz
+JDF	Dresden,Hbf
+JDF	Uman,AS
+JDF	Odesa,AS
+JDF	Chust,ul.Lvivska
+JDF	Paris,Bercy Seine
+JDF	Strasbourg,Place de l'Étoile
+JDF	Strasbourg,ZOLL
+JDF	Kehl,ZOLL
+JDF	Stuttgart,Leonberg,Belforter Platz
+JDF	Reims,Bezannes,Gare TGV Champagne Ardennes
+JDF	Forbach,ZOLL
+JDF	Saarbrücken,ZOLL
+JDF	Saarbrücken,Fernbusbahnhof Dudweilerstrasse
+JDF	Mannheim,ZOB Heinrich-von-Stephan-Str.
+JDF	Heidelberg,Alte Eppelheimer Str/E-M-Str
+JDF	Wolpertshausen
+JDF	Nürnberg,Zentraler Omnibusbahnhof (ZOB)
+JDF	Běleč
+JDF	Kiev,AS Petlyury
+JDF	Charkov,AS Privokzalna
+JDF	München,ZOB Hackerbrücke
+JDF	Deljatin,AS
+JDF	Hegyeshalom,ZOLL
+JDF	Nickelsdorf,ZOLL
+JDF	Wien,VIB Erdberg
+JDF	Kaluš,AS
+JDF	Wien,Hbf Wiedner Gürtel
+JDF	Smolnica,ZOLL
+JDF	Zolotonoša,AS
+JDF	Kremenčuk,AS
+JDF	Lyon,Gerland International Bus Station
+JDF	Saint-Julien-en-Genevois,ZOLL
+JDF	Bardonnex,ZOLL
+JDF	Geneve,gare rout.-pl.Dorciere
+JDF	Lausanne,park.Velodrome
+JDF	Bern,Car-Terminal Neufeld
+JDF	Zürich,Carparkplatz am Sihlquai
+JDF	St.Gallen,Lagerstrasse
+JDF	Diepoldsau,ZOLL
+JDF	Hohenems,ZOLL
+JDF	Au,ZOLL
+JDF	Lustenau,ZOLL
+JDF	Hörbranz,ZOLL
+JDF	Lindau,ZOLL
+JDF	München,ZOB Hackerbrücke
+JDF	München,Flughafen FJS
+JDF	Berlin,Bahnhof Südkreuz
+JDF	Berlin,ZOB am Funkturm
+JDF	Berlin,Flughafen Tegel Fernbuslinien
+JDF	Rostock,ZOB am Hauptbahnhof
+JDF	Puttgarden,ZOLL
+JDF	Rodbyhavn,ZOLL
+JDF	Cherson,AS
+JDF	Mykolajiv,AS
+JDF	Voznesensk,AS
+JDF	Južnoukrajinsk,AS
+JDF	Pervomajsk,AS
+JDF	Nemyriv,AS
+JDF	Zvolen,AS
+JDF	Banská Bystrica,AS
+JDF	Charkov,AS
+JDF	Odesa,AS
+JDF	Chornomorsk,AS
+JDF	Bilhorod-Dnistrovskyi,AS
+JDF	Kurort Oberwiesenthal,Am Bahnhof
+JDF	Kurort Oberwiesenthal,Markt
+JDF	Kurort Oberwiesenthal,Hotel am Fichtelberg
+JDF	Kurort Oberwiesenthal,Neues Haus
+JDF	Užhorod,ZOLL
+JDF	Užhorod,AS
+JDF	Heidelberg,Hbf
+JDF	Lyon,Saint Exupéry Airport
+JDF	Dole,Parking du Péage de Dole
+JDF	Besancon,Avenue de Maréchal Foch
+JDF	Montbéliard,Acropole
+JDF	Belfort,Avenue Fauborg de Montbéliard
+JDF	Ottmarsheim,ZOLL
+JDF	Steinenstadt,ZOLL
+JDF	Freiburg,Zentrale Omnibusbahnhof (ZOB)
+JDF	Bratislava,Jarovce,št.hr.CLO
+JDF	Kittsee,ZOLL
+JDF	Mykolajiv,prosp.Bohojavlenskyy
+JDF	Hajsyn,AS
+JDF	Odesa,žel.st.
+JDF	Dubove,AS
+JDF	Stiring-Wendel,ZOLL
+JDF	Zaporožje,AS
+JDF	Dnepropetrovsk,AS
+JDF	München,Arnulfstr.
+JDF	Sarajevo,Autobuska stanica
+JDF	Zenica,Autobuska stanica
+JDF	Doboj,Autobuska stanica
+JDF	Šamac,ZOLL
+JDF	Slavonski Šamac,ZOLL
+JDF	Kneževo,ZOLL
+JDF	Udvar,ZOLL
+JDF	Kropyvnytskyi,AS
+JDF	Nitra,AS
+JDF	Beregovo,AS
+JDF	Vynohradiv,AS
+JDF	Teresva,AS
+JDF	Polyanytsya,AZ Bukovel
+JDF	Yablunytsya,AS
+JDF	Vorochta,AS
+JDF	Tatariv,AS
+JDF	Monastyryska,AS
+JDF	Bučač,AS
+JDF	Kiev,Avtovokzal Kiev
+JDF	Dresden,Bahnhof-Bayerische Strasse
+JDF	Zürich,Flughafen
+JDF	Kreuzlingen,ZOLL Autobahn A7
+JDF	Konstanz,ZOLL Autobahn B33
+JDF	Konstanz,Fernbusbahnhof
+JDF	Konstanz,Allmannsdorf
+JDF	Meersburg,Kirche
+JDF	Friedrichshafen,Stadtbahnhof
+JDF	Regensburg,Fernbushaltestelle am Hbf (Bahnhofstr.)
+JDF	Nadlac,ZOLL
+JDF	Bautzen,August-Bebel-Pl
+JDF	Zittau,Bahnhof
+JDF	Zittau,ZOLL
+JDF	Wien,VIB Erdberg
+JDF	Baden-Baden,Bahnhof
+JDF	Karlsruhe,Hinterm Bahnhof
+JDF	Kornwestheim,Bahnhof
+JDF	Zwickau,Hbf
+JDF	Chemnitz,Dresdner Str.58
+JDF	Brezno,AS
+JDF	Tisovec,nám.
+JDF	Muráň,nám.
+JDF	Revúca,AS
+JDF	Jelšava,nám.
+JDF	Štítnik,nám.
+JDF	Rožňava,AS
+JDF	Košice,Šaca,Benzinol
+JDF	Lublin,dw.aut.Glowny
+JDF	Dorohusk,CLO
+JDF	Čerkasy,AS
+JDF	Oleksandrija,AS
+JDF	Černovcy,AS-2
+JDF	Černovcy,AS-1
+JDF	Ďiakovo,ZOLL
+JDF	Halmeu,ZOLL
+JDF	Valea lui Mihai,ZOLL
+JDF	Nyírábrány,ZOLL
+JDF	Rajka,oh.ZOLL E75
+JDF	Schönefeld,Flughafen Berlin
+JDF	Annaberg-Buchholz,Geyersdorfer Str
+JDF	Kurort Oberwiesenthal,Cityparkplatz
+JDF	Bad Reichenhall,ZOLL
+JDF	Walserberg,ZOLL
+JDF	Salzburg,Süd
+JDF	Maastricht,ZOLL
+JDF	Maastricht,Station
+JDF	Bocholtz,ZOLL
+JDF	Mižhirja,AS
+JDF	Siněvir,AS
+JDF	Dnipro,AS
+JDF	Czestochowa,Wolności
+JDF	Lodz,Aleja Włókniarzy 227
+JDF	Warszawa,dw.aut.
+JDF	Chelm,dw.aut.
+JDF	Koveľ,AS
+JDF	Lutsk,AS
+JDF	Mykolajiv,AS Pivdenna
+JDF	Chmilnik,AS
+JDF	Röszke,ZOLL
+JDF	Preševo,ZOLL
+JDF	Tabanovce,ZOLL
+JDF	Skopje,AS
+JDF	Novovolynsk,AS
+JDF	Volodymyr Volynskyj,AS
+JDF	Kryvý Rih,AS
+JDF	London,Victoria Green Line Station
+JDF	Folkestone,ZOLL
+JDF	Calais,ZOLL
+JDF	Dunkergue,ZOLL
+JDF	Veurne,ZOLL
+JDF	Brussel,Gare du Midi
+JDF	Sterpenich,ZOLL
+JDF	Windhof,ZOLL
+JDF	Luxembourg,P+R Bouillon
+JDF	Remerschen,ZOLL
+JDF	Perl,ZOLL dálnice
+JDF	Kiev,žel.st.
+JDF	Kiev,AS Dačnaja
+JDF	Černigov,AS
+JDF	Mulhouse,gare rout.
+JDF	Kehl,haltestelle Hbf
+JDF	Heilbronn,Hbf
+JDF	Roma,Largo Mazzoni (Autostaz.Tiburtina)
+JDF	Scandicci,Villa Costanza Park & Ride
+JDF	Bologna,Autostaz.Piazza XX Settembre
+JDF	Padova,Autostaz.VIALLE DELLA PACE
+JDF	Udine,Autostaz.Viale Europa Unita
+JDF	Tarvisio,Coccau,ZOLL
+JDF	Thörl Maglern,ZOLL
+JDF	Marienberg,Gewerbegebiet
+JDF	Marienberg,Erzgebirgskasarne
+JDF	Mohylew,Leninska 93
+JDF	Minsk,centr.nádr.
+JDF	Brest,ZOLL
+JDF	Terespol,CLO
+JDF	Warszawa,dw.Wschodni
+JDF	Frankfurt am Main,Fernbusbahnhof Stuttgarter Str.
+JDF	Csengersima,ZOLL
+JDF	Petea,ZOLL
+JDF	St.Margrethen,ZOLL
+JDF	Hörbranz,ZOLL
+JDF	Lindau,ZOLL
+JDF	Horgoš,Röszke,ZOLL
+JDF	Prilep
+JDF	Ohrid,AS
+JDF	Boryslav,AS
+JDF	Stebnyk,AS
+JDF	Amsterdam,Sloterdijk
+JDF	Den Haag,Central Station (Schedeldoekshaven)
+JDF	Rotterdam,Centr.St.Conradstraat
+JDF	Eindhoven,JF Kennedylaan/Limbopad
+JDF	Venlo,ZOLL
+JDF	Kaldenkirchen,ZOLL
+JDF	Düsseldorf,Hbf Worringerstr.
+JDF	Köln,Köln/Bonn Airport Fernbusbahnhof
+JDF	Frankfurt am Main,Flughafen Charterbusspur P32
+JDF	Split,aut.kolodvor
+JDF	Trogir,aut.kolodvor
+JDF	Šibenik,aut.kolodvor
+JDF	Vodice,aut.kolodvor
+JDF	Zadar,aut.kolodvor
+JDF	Leverkusen,Busbahnhof Leverkusen-Mitte
+JDF	Düsseldorf,Fernbushaltestelle Woringerstr.
+JDF	Essen,ZOB
+JDF	Bochum,Wittener Strasse unter der DB-Brücke am Hbf
+JDF	Dortmund,ZOB
+JDF	Halle,ZOB
+JDF	Leipzig,FBT/Fernbusterminal
+JDF	Csanádpalota,ZOLL
+JDF	Oslo,Bussterminal
+JDF	Svinesundhagen,ZOLL
+JDF	Svinesund,ZOLL
+JDF	Göteborg,Akareplatsen
+JDF	Halmstad,Regionbussterminalen
+JDF	Lund,Busstationen
+JDF	Malmö,Centralstation
+JDF	Malmö,ZOLL
+JDF	Kobenhavn,ZOLL
+JDF	Kastrup,lufthavn
+JDF	Kobenhavn,Busterminal
+JDF	Nykobing Falster
+JDF	Gedser,Havn ZOLL
+JDF	Puttgarden,ZOLL
+JDF	Puttgarden,Ferryterminal
+JDF	Rostock,Fährhafen Scandlines
+JDF	Rostock,ZOB am Hauptbahnhof
+JDF	Neckarsulm,Bhf
+JDF	Chorol,AS
+JDF	Ingolstadt,OB Esplanade
+JDF	München,Busterminal Nord Fröttman.
+JDF	Augsburg,Fernbushaltestelle Biberbachstraße
+JDF	Ulm,International Bus Stop at Eberhard-Finckh-Straße
+JDF	Stuttgart,Airport Busterminal SAB
+JDF	Ludwigsburg,Bahnhofstraße 30
+JDF	Heilbronn,haltestelle Bahnhofstrasse
+JDF	Darmstadt,ZOB Zweifalltorweg
+JDF	Frankfurt am Main,Flughafen Terminal 1-P36
+JDF	Regensburg,Fernbushaltestelle am Hbf (Bahnhofstr.)
+JDF	Botosani,autogara
+JDF	Suceava,autogara
+JDF	Cluj-Napoca,Autogara Sens Vest
+JDF	Oradea,autogara INTRANS
+JDF	Bors,ZOLL
+JDF	Ártánd,oh.ZOLL
+JDF	Říčky v Orl.h.,SKI centrum
+JDF	Bratislava,Jarovce,št.hr.CLO
+JDF	Kittsee,ZOLL
+JDF	Istanbul,Büyük Otogar Esenler
+JDF	Kapykule,ZOLL
+JDF	Kap.Andreevo,ZOLL
+JDF	Vidin,ZOLL
+JDF	Kalafat,ZOLL
+JDF	Lipt.Mikuláš,AS
+JDF	Ružomberok,AS
+JDF	Letyčiv,AS
+JDF	Baranovichi
+JDF	Brest,centr.nádr.
+JDF	Kielce,dw.PKS
+JDF	Dnipro,Bogdan Khmelnitsky Ave 29p
+JDF	Zalishchyky,AS
+JDF	Tovste,AS
+JDF	Židačiv,AS
+JDF	Novyj Rozdil,AS
+JDF	Thayngen,ZOLL
+JDF	Bietingen,ZOLL
+JDF	Tübingen,Busbahnhof
+JDF	Stuttgart,Airport Busterminal SAB
+JDF	Ulm,International Bus Stop at Eberhard-Finckh-Straße
+JDF	Augsburg,Fernbushaltestelle Biberbachstraße
+JDF	Aichach,Bäckerei Zametzer
+JDF	Ingolstadt,Am Nordbahnhof
+JDF	Charkov,AS Kinnyi Rynok
+JDF	Užhorod,AS-3
+JDF	Mukačevo,AS-2
+JDF	Iršava,AS-2
+JDF	Buštyno
+JDF	Tjačiv,Polova 2
+JDF	Drahovo
+JDF	Höchst,ZOLL
+JDF	Bregenz,Hauptbahnhof/Busbf. Fritz-Mayer Platz
+JDF	Bremen,ZOB International
+JDF	Hamburg,ZOB
+JDF	Udvar,ZOLL
+JDF	Kneževo,ZOLL
+JDF	Šamac,ZOLL
+JDF	Šamac,Autobuska stanica
+JDF	Modriča,Autobuska stanica
+JDF	Doboj,Autobuska stanica
+JDF	Maglaj,Autobuska stanica
+JDF	Žepče,Autobuska stanica
+JDF	Zenica,Autobuska stanica
+JDF	Kakanj,Autobuska stanica
+JDF	Visoko,Autobuska stanica
+JDF	Sarajevo,Autobuska stanica
+JDF	Kostelec,Kostelecký vrch
+JDF	Paris,Pershing-Porte Maillot
+JDF	Paris,Aéroport Charles de Gaulle (Terminal 3)
+JDF	Lille,Boulevard de Turin
+JDF	Neuville-en-Ferrain,CLO
+JDF	Mennen,CLO
+JDF	Mol,ZOLL
+JDF	Bladel,ZOLL
+JDF	Nijmegen,Centraal Station
+JDF	Arnhem,Centr.St.Uitgang Sonsbeek
+JDF	Enschede,Centraal Station
+JDF	De Lutte,ZOLL
+JDF	Bad Bentheim,ZOLL
+JDF	Osnabrück,Busbahnhof
+JDF	Bad Oeynhausen,ZOB
+JDF	Braunschweig,ZOB
+JDF	Magdeburg,ZOB Bussteig 7
+JDF	Paris,Gare Paris Bercy
+JDF	Strasbourg,ZOLL
+JDF	Kehl,ZOLL
+JDF	Zagreb,aut.kolodvor
+JDF	Brugge,Rijselstraat-Spoorwegstraat
+JDF	Gent,Dampoort Station
+JDF	Leuven,Station
+JDF	Hasselt,Station
+JDF	Veldwezelt,ZOLL
+JDF	Vetschau,ZOLL
+JDF	Aachen,Henricistrasse
+JDF	Bonn,FBH Museumsmeile Joseph-Beuys-Allee
+JDF	Frankfurt am Main,Flughafen
+JDF	Würzburg,Hbf
+JDF	Erlangen,Zentraler Omnibusbahnhof
+JDF	Barcelona,est.de autobuses Norte
+JDF	La Jonquera,ZOLL
+JDF	Le Perthus,ZOLL
+JDF	Narbonne,gare rout.
+JDF	Beziers,face a la gare-blvd.de Verdun
+JDF	Montpellier,Sabines
+JDF	Grenoble,Condillac-Universités
+JDF	Annecy,gare rout.-rue de l'Industrie
+JDF	Basel,Meret Oppenheim-Strasse
+JDF	Basel,Weil am Rhein Autobahn ZOLL
+JDF	Weil am Rhein,Autobahn ZOLL
+JDF	Snina,nám.
+JDF	Humenné,žel.st.
+JDF	Strážske,aut.st.
+JDF	Vranov n.Topľou,AS
+JDF	Hanušovce n.Topľou,nám.
+JDF	Prešov,AS MHD žel.st.
+JDF	Levoča,AS
+JDF	Spišská N.Ves,AS
+JDF	Poprad,Dom kultúry
+JDF	Pula,aut.kolodvor
+JDF	Rovinj,aut.kolodvor
+JDF	Poreč,aut.kolodvor
+JDF	Umag,aut.kolodvor
+JDF	Plovanija,ZOLL
+JDF	Sečovlje,ZOLL
+JDF	Portorož
+JDF	Koper,Banka
+JDF	Škofije,ZOLL
+JDF	Rabuiese,ZOLL
+JDF	Trieste,Autostaz.Via Flovio Gioia
+JDF	Fernetti,ZOLL
+JDF	Fernetiči,ZOLL
+JDF	Ljubljana,aut.kolodvor
+JDF	Jesenice,ZOLL Karavanke Tunel
+JDF	Rosenbach,ZOLL Karawankentunnel
+JDF	Lindau,Blaukreuzstrasse
+JDF	Memmingen,ZOB
+JDF	Užhorod,Haharina 38A
+JDF	Mukačevo,Lavkivská 1E
+JDF	Berlin,Flughafen Schönefeld Parkplatz P3
+JDF	Berlin,Alexanderplatz
+JDF	Rostock,Fährhafen ZOLL
+JDF	Kobenhavn,Ingerslevsgade DGI-Byen
+JDF	KARLA
+JDF	London,Victoria Coach Station
+JDF	Dover,Eastern Docks
+JDF	Dover,ZOLL
+JDF	Calais,Car Ferry Terminal
+JDF	Lille,gare Lille Europe-Bld de Turin
+JDF	Camphin-en-Pévele,ZOLL
+JDF	Tournai,ZOLL
+JDF	Brussel,CCN Gare du Nord
+JDF	Rodbyhavn,ZOLL
+JDF	Hamburg,ZOB
+JDF	Chemnitz,Fernbusterminal
+JDF	Holíč,Kátovská
+JDF	Holíč,Sasinkova
+JDF	Kosiv,AS
+JDF	Vyžnycja,AS
+JDF	Storožynec,AS
+JDF	Ryškan,AS
+JDF	Žovkva,AS
+JDF	Červonohrad,AS
+JDF	Raděhiv
+JDF	Horohiv
+JDF	Pryluky,AS
+JDF	Romny,AS
+JDF	Sumy,AS
+JDF	Pavlohrad,AS
+JDF	Pokrovsk,AS
+JDF	Mukačevo,AS-2
+JDF	Nürnberg,ZOB Käte-Strobel-Strasse (Adcom-Center)
+JDF	Chop,AS
+JDF	Užhorod,AS-3
+JDF	Mukačevo,AS-2
+JDF	Iršava,AS-2
+JDF	Vynohradiv,I.Franka 137
+JDF	Vyšné Nemecké,št.hr.
+JDF	Zittau,Weinau
+JDF	Zittau,Abzweig zur Weinau
+JDF	Luzhanka,ZOLL
+JDF	Milano,Via Giulio Natta
+JDF	Como,ZOLL
+JDF	Chiasso,ZOLL
+JDF	Bietingen,ZOLL
+JDF	Znamjanka,AS
+JDF	Smila,AS
+JDF	Pereyaslav-Khmelnytsky,AS
+JDF	Netišyn,AS
+JDF	Lodz,dw.PKS
+JDF	Poznań,D.A.Poznan Glowny
+JDF	Zielona Góra,dw.PKS
+JDF	Turka,AS
+JDF	Staryi Sambor,AS
+JDF	Albita,ZOLL
+JDF	Leušeny,ZOLL
+JDF	Kamjanske,AS
+JDF	Wien,Erdbergstrasse
+JDF	Zittau,Ottokarplatz
+JDF	Zittau,Hochschule
+JDF	Rostock,Fährhafen ZOLL
+JDF	Berlin,Alexanderplatz
+JDF	Berlin,Flughafen Schönefeld Parkplatz P3
+JDF	Helsingborg,Hamnplan
+JDF	Landskrona,Centralstation
+JDF	Kušnitsja,AS
+JDF	Sereď,Nám.slobody
+JDF	Trnava,AS
+JDF	Chisinau,aut.nádr.SUD
+JDF	Milano,Autostazione Lampugnano via NATTA
+JDF	Como,Piazzale San Gottardo
+JDF	Como,ZOLL
+JDF	Lugano,Via Ciani
+JDF	Luzern,Landenberg
+JDF	Hohenems,ZOLL
+JDF	München,Flughafen FJS
+JDF	Gornji Macelj,ZOLL
+JDF	Gruškovlje,ZOLL
+JDF	Maribor,aut.kolodvor
+JDF	Šentilj,ZOLL
+JDF	Spielfeld,ZOLL
+JDF	Graz,P&R Webling
+JDF	Kleinhaugsdorf,ZOLL
+JDF	Hatě,CLO
+JDF	Milano,Autostazione Lampugnano via NATTA
+JDF	Como,Piazzale San Gottardo
+JDF	Lugano,Pazzallo,P+R Fornaci
+JDF	Hinterstoder,Gemeindehaus
+JDF	Čuhujiv,AS
+JDF	Izjum,AS
+JDF	Slavjansk,AS
+JDF	Kramatorsk,AS
+JDF	Drosendorf,Schule
+JDF	Bärnau,Post
+JDF	Izmail,AS
+JDF	Tatarbunary,AS
+JDF	Aschaffenburg,Busbahnhof
+JDF	Arlanda,Airport Terminal 4 & 5
+JDF	Stockholm,Cityterminalen
+JDF	Norrköping
+JDF	Linköping,Fjärrbussterminalen
+JDF	Jönköping
+JDF	Berlin,Alt-Tegel Karolinenstrasse
+JDF	Lityn,AS
+JDF	Charkov,AS Poltavsky Shlyakh
+JDF	Špola,AS
+JDF	Zvenyhorodka,AS
+JDF	Talne,AS
+JDF	Uhryniv,ZOLL
+JDF	Kroscienko,ZOLL
+JDF	Dolhobyczow,CLO
+JDF	Heiligenblut,Seilbahn Talstation
+JDF	Winklern im Mölltal,Busterminal
+JDF	Flattach,Bundesstraße
+JDF	Obervellach,Feuerwehrhas
+JDF	Katschberg,Passhöhe
+JDF	Beregsurány,ZOLL
+JDF	Turnov,aut.nádr.
+JDF	Battonya,ZOLL
+JDF	Turnu,ZOLL
+JDF	Leušeny,ZOLL
+JDF	Venezia,MESTRE Via CaMarcello
+JDF	Bratislava,Mlynské nivy
