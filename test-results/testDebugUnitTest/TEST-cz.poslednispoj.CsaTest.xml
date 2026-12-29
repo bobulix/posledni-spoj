@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cz.poslednispoj.CsaTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-29T11:53:07" hostname="runnervmee2he" time="5.132">
+  <properties/>
+  <testcase name="profileIsConsistent" classname="cz.poslednispoj.CsaTest" time="5.132"/>
+  <system-out><![CDATA[jízd 311631, spojů dne 2301888, čtení 164 ms, sestavení dne 302 ms, výpočet 1113 ms
+den 0: spojů 2301888, sestavení 260 ms, výpočet 793 ms
+den 1: spojů 2301503, sestavení 226 ms, výpočet 329 ms
+den 2: spojů 2302352, sestavení 81 ms, výpočet 307 ms
+den 3: spojů 2040524, sestavení 59 ms, výpočet 264 ms
+dosažitelných zastávek: 35053
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

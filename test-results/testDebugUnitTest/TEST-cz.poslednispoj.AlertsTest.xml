@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cz.poslednispoj.AlertsTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-29T11:53:06" hostname="runnervmee2he" time="0.995">
+  <properties/>
+  <testcase name="parsesLiveAlerts" classname="cz.poslednispoj.AlertsTest" time="0.995"/>
+  <system-out><![CDATA[mimořádností: 5
+- Karlovo náměstí - Stadion Strahov (oběma směry) | linky [L53] | https://pid.cz/mimoradnost/?uuid=aaed6925-dc56-42bb-8573-58967c4494e7 | období 1
+- Kralupy nad Vltavou – Libčice nad Vltavou | linky [L1004] | https://pid.cz/mimoradnost/?uuid=be593dcc-e1b6-411a-a7e5-7ad2285680a1 | období 1
+- K Výzkumným ústavům: dočasná změna trasy a zastávek autobusů | linky [L138, L203] | https://pid.cz/mimoradnost/?uuid=e810d416-12d2-495a-b47b-0f784b2fea44 | období 1
+- Prázdninové omezení provozu linek 438, 451 a 477 | linky [L451, L477, L438] | https://pid.cz/mimoradnost/?uuid=3e694ef3-5cb7-4296-8714-89e6cf74fdd6 | období 1
+- Stochov,Slovanka I | linky [L590, L415] | https://pid.cz/mimoradnost/?uuid=159153ed-880f-44a9-828f-660711af2b4d | období 1
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

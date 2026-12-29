@@ -1,0 +1,12 @@
+mimořádností: 5
+�- Karlovo náměstí - Stadion Strahov (oběma směry) | linky [L53] | https://pid.cz/mimoradnost/?uuid=aaed6925-dc56-42bb-8573-58967c4494e7 | období 1
+�- Kralupy nad Vltavou – Libčice nad Vltavou | linky [L1004] | https://pid.cz/mimoradnost/?uuid=be593dcc-e1b6-411a-a7e5-7ad2285680a1 | období 1
+�- K Výzkumným ústavům: dočasná změna trasy a zastávek autobusů | linky [L138, L203] | https://pid.cz/mimoradnost/?uuid=e810d416-12d2-495a-b47b-0f784b2fea44 | období 1
+�- Prázdninové omezení provozu linek 438, 451 a 477 | linky [L451, L477, L438] | https://pid.cz/mimoradnost/?uuid=3e694ef3-5cb7-4296-8714-89e6cf74fdd6 | období 1
+~- Stochov,Slovanka I | linky [L590, L415] | https://pid.cz/mimoradnost/?uuid=159153ed-880f-44a9-828f-660711af2b4d | období 1
+[jízd 311631, spojů dne 2301888, čtení 164 ms, sestavení dne 302 ms, výpočet 1113 ms
+;den 0: spojů 2301888, sestavení 260 ms, výpočet 793 ms
+;den 1: spojů 2301503, sestavení 226 ms, výpočet 329 ms
+:den 2: spojů 2302352, sestavení 81 ms, výpočet 307 ms
+:den 3: spojů 2040524, sestavení 59 ms, výpočet 264 ms
+!dosažitelných zastávek: 35053
